@@ -1,3 +1,3 @@
 export function testOne() {
-    console.log('Тестовый код 1');
+    console.log('Поправлено в коммите 2');
 }
